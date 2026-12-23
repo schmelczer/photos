@@ -31,7 +31,7 @@
   "bugs": {
     "url": "https://github.com/schmelczerandras/photos/issues"
   },
-  "homepage": "https://schmelczer.dev/photos/",
+  "homepage": "https://photos.schmelczer.dev/",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@playwright/test": "^1.60.0",

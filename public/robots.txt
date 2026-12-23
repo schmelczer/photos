@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://schmelczer.dev/photos/sitemap.xml
+Sitemap: https://photos.schmelczer.dev/sitemap.xml

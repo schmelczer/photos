@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { defineConfig, type Plugin } from 'vite';
 
-const SITE_URL = 'https://schmelczer.dev/photos/';
+const SITE_URL = 'https://photos.schmelczer.dev/';
 
 const readGallerySection = (name: string): string => {
   try {
